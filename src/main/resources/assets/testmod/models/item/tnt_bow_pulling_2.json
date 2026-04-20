@@ -1,0 +1,6 @@
+{
+  "parent": "item/bow",
+  "textures": {
+    "layer0": "testmod:item/tnt_bow_pulling_2"
+  }
+}
